@@ -2,7 +2,7 @@
   "login": "ThesngNguyen",
   "level": 12,
   "overall": "A",
-  "overallPercentile": 0.8955127923415814,
+  "overallPercentile": 0.89798261173834,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 351,
+      "value": 352,
       "rank": "A",
-      "percentile": 0.8972549342828617
+      "percentile": 0.897584120238326
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 3,
-      "rank": "D",
-      "percentile": 0.507696117492914
+      "value": 4,
+      "rank": "C",
+      "percentile": 0.6331483952649493
     },
     {
       "code": "LUK",
@@ -48,7 +48,22 @@
       "percentile": 0.8348183849229494
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "D",
+      "to": "C",
+      "at": "2026-12-01T07:40:16.535Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-01T07:40:16.535Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 351
+      "value": 352
     },
     {
       "id": "unbroken",
@@ -93,7 +108,7 @@
     {
       "id": "gate-opener",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "raider",
@@ -143,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 6
+      "value": 7
     },
     {
       "id": "daily-grinder",
@@ -158,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 4
+      "value": 6
     },
     {
       "id": "boss-slayer",
@@ -168,16 +183,21 @@
     {
       "id": "escape-artist",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "collector",
-      "tier": 0,
-      "value": 3
+      "tier": 1,
+      "value": 4
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -447,14 +467,15 @@
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 4,
+    "questsDone": 6,
     "bosses": [],
-    "escapes": 1,
+    "escapes": 2,
     "kinds": [
       "contribute",
       "average",
-      "weekend"
+      "weekend",
+      "commit"
     ]
   },
-  "syncedAt": "2026-11-29T23:04:00.607Z"
+  "syncedAt": "2026-12-01T07:40:16.535Z"
 }
